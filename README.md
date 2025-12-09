@@ -17,7 +17,7 @@ Convert audio files into written text transcriptions
 6. Text to Speech
 Functionality: Lifelike Voiceovers
 Generate realistic AI voiceovers from text input
-📊 Additional Features:
+ Additional Features:
 Dashboard: Central hub for accessing all tools
 Credits System: Usage is tracked through a credit system (users start with 50 credits)
 History: Track previous creations and projects
